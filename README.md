@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-21 01:20 UTC
+## Latest list — 2026-11-30 14:19 UTC
 
-New models listed between 2026-11-21 00:21 UTC and 2026-11-21 01:20 UTC.
+New models listed between 2026-11-30 13:21 UTC and 2026-11-30 14:19 UTC.
 
-[Full CSV](data/new-models-2026-11-21T01-20-22-664528Z.csv)
+[Full CSV](data/new-models-2026-11-30T14-19-34-181342Z.csv)
 
 | Created (UTC) | Model | Context | Prompt $/M | Completion $/M |
 | :------------ | :---- | ------: | ---------: | -------------: |
-| 2026-11-21 00:49:48 | [RadixArk: DaisyRose 27B](https://openrouter.ai/radixark/daisyrose-27b) | 262,144 | $0.15 | $1.88 |
+| 2026-11-30 14:10:03 | [MoonshotAI: Kimi Pro Latest](https://openrouter.ai/~moonshotai/kimi-pro-latest) | 1,048,576 | $0.24 | $8.15 |
 
 ## Data source
 

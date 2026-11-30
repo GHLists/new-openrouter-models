@@ -1,0 +1,2 @@
+created_at,model,name,context_length,prompt_price,completion_price,modality,description
+2026-11-30T14:10:03Z,~moonshotai/kimi-pro-latest,MoonshotAI: Kimi Pro Latest,1048576,0.0000002403,0.0000081523,text+image+video->text,This model always redirects to the latest model in the Kimi Pro family.
