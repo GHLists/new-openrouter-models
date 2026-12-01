@@ -9,17 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 22:19 UTC
+## Latest list — 2026-12-01 18:21 UTC
 
-New models listed between 2026-11-30 21:22 UTC and 2026-11-30 22:19 UTC.
+New models listed between 2026-12-01 17:20 UTC and 2026-12-01 18:21 UTC.
 
-[Full CSV](data/new-models-2026-11-30T22-19-50-983064Z.csv)
+[Full CSV](data/new-models-2026-12-01T18-21-37-769556Z.csv)
 
 | Created (UTC) | Model | Context | Prompt $/M | Completion $/M |
 | :------------ | :---- | ------: | ---------: | -------------: |
-| 2026-11-30 21:52:59 | [Google: Gemini Neon Latest](https://openrouter.ai/~google/gemini-neon-latest) | 1,048,576 | $3.00 | $15.00 |
-| 2026-11-30 22:02:36 | [Google: Gemini Carbon Latest](https://openrouter.ai/~google/gemini-carbon-latest) | 1,048,576 | $2.00 | $10.00 |
-| 2026-11-30 22:02:37 | [Google: Gemini Hydrogen Latest](https://openrouter.ai/~google/gemini-hydrogen-latest) | 1,048,576 | $1.50 | $7.50 |
+| 2026-12-01 17:50:13 | [Amazon: Ergo 1.0](https://openrouter.ai/amazon/ergo-1.0) | 1,048,568 | $1.00 | $3.00 |
 
 ## Data source
 
