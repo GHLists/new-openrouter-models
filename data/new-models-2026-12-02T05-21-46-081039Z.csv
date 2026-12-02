@@ -1,0 +1,2 @@
+created_at,model,name,context_length,prompt_price,completion_price,modality,description
+2026-12-02T04:47:16Z,z-ai/glm-5.4,Z.ai: GLM 5.4,1048576,0.0000004,0.000002464,text+image+video->text,"GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities."

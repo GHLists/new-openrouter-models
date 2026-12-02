@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 18:21 UTC
+## Latest list — 2026-12-02 05:21 UTC
 
-New models listed between 2026-12-01 17:20 UTC and 2026-12-01 18:21 UTC.
+New models listed between 2026-12-02 04:21 UTC and 2026-12-02 05:21 UTC.
 
-[Full CSV](data/new-models-2026-12-01T18-21-37-769556Z.csv)
+[Full CSV](data/new-models-2026-12-02T05-21-46-081039Z.csv)
 
 | Created (UTC) | Model | Context | Prompt $/M | Completion $/M |
 | :------------ | :---- | ------: | ---------: | -------------: |
-| 2026-12-01 17:50:13 | [Amazon: Ergo 1.0](https://openrouter.ai/amazon/ergo-1.0) | 1,048,568 | $1.00 | $3.00 |
+| 2026-12-02 04:47:16 | [Z.ai: GLM 5.4](https://openrouter.ai/z-ai/glm-5.4) | 1,048,576 | $0.40 | $2.46 |
 
 ## Data source
 
