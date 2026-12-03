@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 23:21 UTC
+## Latest list — 2026-12-03 16:20 UTC
 
-New models listed between 2026-12-02 22:21 UTC and 2026-12-02 23:21 UTC.
+New models listed between 2026-12-03 15:20 UTC and 2026-12-03 16:20 UTC.
 
-[Full CSV](data/new-models-2026-12-02T23-21-09-615556Z.csv)
+[Full CSV](data/new-models-2026-12-03T16-20-36-702869Z.csv)
 
 | Created (UTC) | Model | Context | Prompt $/M | Completion $/M |
 | :------------ | :---- | ------: | ---------: | -------------: |
-| 2026-12-02 23:07:27 | [Recursive: Flint Latest](https://openrouter.ai/~recursive/flint-latest) | 262,144 | varies | varies |
+| 2026-12-03 15:24:49 | [MiniMax: MiniMax M4](https://openrouter.ai/minimax/minimax-m4) | 1,000,000 | $0.80 | $3.10 |
 
 ## Data source
 
