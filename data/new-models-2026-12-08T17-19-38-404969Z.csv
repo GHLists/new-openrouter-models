@@ -1,0 +1,2 @@
+created_at,model,name,context_length,prompt_price,completion_price,modality,description
+2026-12-08T17:02:46Z,google/gemini-nano-banana-3,Google: Nano Banana 3,131072,0.0000015,0.0000075,text+image->text+image,"Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text...."
