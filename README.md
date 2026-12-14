@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 17:19 UTC
+## Latest list — 2026-12-14 13:21 UTC
 
-New models listed between 2026-12-08 16:20 UTC and 2026-12-08 17:19 UTC.
+New models listed between 2026-12-14 12:22 UTC and 2026-12-14 13:21 UTC.
 
-[Full CSV](data/new-models-2026-12-08T17-19-38-404969Z.csv)
+[Full CSV](data/new-models-2026-12-14T13-21-06-117891Z.csv)
 
 | Created (UTC) | Model | Context | Prompt $/M | Completion $/M |
 | :------------ | :---- | ------: | ---------: | -------------: |
-| 2026-12-08 17:02:46 | [Google: Nano Banana 3](https://openrouter.ai/google/gemini-nano-banana-3) | 131,072 | $1.50 | $7.50 |
+| 2026-12-14 12:23:00 | [DeepSeek: DeepSeek V4.1 Flash 1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) | 1,048,576 | $0.15 | $0.60 |
 
 ## Data source
 
