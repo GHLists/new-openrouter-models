@@ -1,0 +1,3 @@
+created_at,model,name,context_length,prompt_price,completion_price,modality,description
+2026-12-17T15:51:29Z,mistralai/mistral-5-flash,Mistral: Mistral 5 Flash,1048576,0.000000105,0.0000003,text+image->text,"Mistral 5 Flash is a mixture-of-experts reasoning model from Mistral AI, with 24B active parameters out of 422B total. It is the larger and more capable of the two Mistral..."
+2026-12-17T15:51:29Z,mistralai/mistral-5-nano,Mistral: Mistral 5 Nano,1048576,0.0000000525,0.00000015,text+image->text,"Mistral 5 Nano is a compact mixture-of-experts reasoning model from Mistral AI, with 7B active parameters out of 95B total. It is the fastest and lowest-cost Mistral 5 model, suited..."

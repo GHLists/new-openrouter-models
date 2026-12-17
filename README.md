@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 21:22 UTC
+## Latest list — 2026-12-17 16:22 UTC
 
-New models listed between 2026-12-15 20:22 UTC and 2026-12-15 21:22 UTC.
+New models listed between 2026-12-17 15:22 UTC and 2026-12-17 16:22 UTC.
 
-[Full CSV](data/new-models-2026-12-15T21-22-16-010198Z.csv)
+[Full CSV](data/new-models-2026-12-17T16-22-51-435964Z.csv)
 
 | Created (UTC) | Model | Context | Prompt $/M | Completion $/M |
 | :------------ | :---- | ------: | ---------: | -------------: |
-| 2026-12-15 20:32:31 | [Qwen: Qwen3.8 Flash Next](https://openrouter.ai/qwen/qwen3.8-flash-next) | 262,144 | $0.15 | $0.50 |
-| 2026-12-15 21:00:14 | [MagicPath: Juice 1](https://openrouter.ai/juice/juice-1) | 32,000 | $4.00 | $22.00 |
+| 2026-12-17 15:51:29 | [Mistral: Mistral 5 Flash](https://openrouter.ai/mistralai/mistral-5-flash) | 1,048,576 | $0.10 | $0.30 |
+| 2026-12-17 15:51:29 | [Mistral: Mistral 5 Nano](https://openrouter.ai/mistralai/mistral-5-nano) | 1,048,576 | $0.05 | $0.15 |
 
 ## Data source
 
