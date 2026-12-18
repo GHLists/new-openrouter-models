@@ -1,0 +1,3 @@
+created_at,model,name,context_length,prompt_price,completion_price,modality,description
+2026-12-18T16:45:38Z,~google/gemini-helium-latest,Google: Gemini Helium Latest,1048576,0.0000015,0.0000075,text+image+file+audio+video->text,This model always redirects to the latest model in the Gemini Helium family.
+2026-12-18T16:45:38Z,google/gemini-helium,Google: Gemini Helium,1048576,0.0000015,0.0000075,text+image+file+audio+video->text,"Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search."
