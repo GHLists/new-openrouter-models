@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 17:20 UTC
+## Latest list — 2026-12-21 22:21 UTC
 
-New models listed between 2026-12-18 16:19 UTC and 2026-12-18 17:20 UTC.
+New models listed between 2026-12-21 21:22 UTC and 2026-12-21 22:21 UTC.
 
-[Full CSV](data/new-models-2026-12-18T17-20-47-632449Z.csv)
+[Full CSV](data/new-models-2026-12-21T22-21-59-721846Z.csv)
 
 | Created (UTC) | Model | Context | Prompt $/M | Completion $/M |
 | :------------ | :---- | ------: | ---------: | -------------: |
-| 2026-12-18 16:45:38 | [Google: Gemini Helium Latest](https://openrouter.ai/~google/gemini-helium-latest) | 1,048,576 | $1.50 | $7.50 |
-| 2026-12-18 16:45:38 | [Google: Gemini Helium](https://openrouter.ai/google/gemini-helium) | 1,048,576 | $1.50 | $7.50 |
+| 2026-12-21 21:25:42 | [OpenAI: GPT-6.2 Cyber](https://openrouter.ai/openai/gpt-6.2-cyber) | 1,050,000 | $40.00 | $200.00 |
 
 ## Data source
 

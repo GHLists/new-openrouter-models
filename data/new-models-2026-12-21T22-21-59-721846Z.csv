@@ -1,0 +1,2 @@
+created_at,model,name,context_length,prompt_price,completion_price,modality,description
+2026-12-21T21:25:42Z,openai/gpt-6.2-cyber,OpenAI: GPT-6.2 Cyber,1050000,0.00004,0.0002,text->text,"GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerabilities. Access is limited..."
