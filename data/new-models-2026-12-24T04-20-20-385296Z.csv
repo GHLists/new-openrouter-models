@@ -1,0 +1,2 @@
+created_at,model,name,context_length,prompt_price,completion_price,modality,description
+2026-12-24T04:01:42Z,tencent/hy4.1-flash,Tencent: Hy4.1 flash,1048576,0.000000035,0.0000001405,text+image->text,"Hy4.1 flash is a cost-efficient multimodal reasoning model from Tencent, with roughly a quarter of the active parameters of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a..."

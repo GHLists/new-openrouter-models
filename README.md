@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 22:21 UTC
+## Latest list — 2026-12-24 04:20 UTC
 
-New models listed between 2026-12-21 21:22 UTC and 2026-12-21 22:21 UTC.
+New models listed between 2026-12-24 03:19 UTC and 2026-12-24 04:20 UTC.
 
-[Full CSV](data/new-models-2026-12-21T22-21-59-721846Z.csv)
+[Full CSV](data/new-models-2026-12-24T04-20-20-385296Z.csv)
 
 | Created (UTC) | Model | Context | Prompt $/M | Completion $/M |
 | :------------ | :---- | ------: | ---------: | -------------: |
-| 2026-12-21 21:25:42 | [OpenAI: GPT-6.2 Cyber](https://openrouter.ai/openai/gpt-6.2-cyber) | 1,050,000 | $40.00 | $200.00 |
+| 2026-12-24 04:01:42 | [Tencent: Hy4.1 flash](https://openrouter.ai/tencent/hy4.1-flash) | 1,048,576 | $0.04 | $0.14 |
 
 ## Data source
 
